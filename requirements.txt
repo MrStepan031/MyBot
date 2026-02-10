@@ -1,0 +1,5 @@
+pyTelegramBotAPI
+g4f
+python-dotenv
+requests
+flask
